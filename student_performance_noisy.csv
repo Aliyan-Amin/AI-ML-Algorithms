@@ -1,0 +1,33 @@
+Student_ID,Age,Gender,Study_Hours,Attendance,Previous_Marks,Internet_Access,Study_Method,Result
+101,20.0,Male,3.0,85,75.0,Yes,Books,Pass
+102,21.0,Female,5.0,90,88.0,No,Online,Pass
+103,19.0,Male,2.0,60,45.0,Yes,Books,Fail
+104,22.0,Female,7.0,95,92.0,Yes,Both,Pass
+105,,Male,4.0,75,60.0,No,Online,Fail
+106,20.0,Female,,80,72.0,Yes,Books,Pass
+107,150.0,Male,6.0,105,95.0,Yes,Both,Pass
+108,21.0,female,3.0,88,65.0,No,books,Fail
+109,19.0,Male,2.0,55,40.0,Yes,Online,Fail
+110,22.0,Female,8.0,98,98.0,Yes,Both,Pass
+111,20.0,Male,5.0,82,78.0,No,Books,Pass
+112,21.0,Female,4.0,91,,Yes,Online,Pass
+113,19.0,Male,2.0,65,50.0,No,Books,Fail
+114,22.0,Female,9.0,96,90.0,Yes,Both,Pass
+115,20.0,Male,3.0,78,68.0,Yes,Online,Fail
+116,21.0,Female,6.0,85,82.0,No,Books,Pass
+117,19.0,Male,1.0,45,35.0,Yes,Both,Fail
+118,22.0,Female,7.0,92,94.0,Yes,Online,Pass
+119,20.0,Male,4.0,80,70.0,No,Books,Pass
+120,21.0,Female,5.0,89,85.0,Yes,Both,Pass
+121,19.0,Male,2.0,62,48.0,No,Online,Fail
+122,22.0,Female,8.0,97,96.0,Yes,Books,Pass
+123,20.0,Male,3.0,75,62.0,Yes,Both,Fail
+124,21.0,Female,6.0,86,80.0,No,Online,Pass
+125,19.0,Male,4.0,70,55.0,Yes,Books,Fail
+126,22.0,Female,5.0,93,89.0,Yes,Both,Pass
+127,20.0,Male,2.0,58,42.0,No,Online,Fail
+128,21.0,Female,7.0,94,93.0,Yes,Books,Pass
+129,19.0,Male,3.0,77,67.0,No,Both,Fail
+130,22.0,Female,6.0,87,84.0,Yes,Online,Pass
+103,19.0, MALE ,2.0,60,45.0,Yes,Books,Fail
+108,21.0,female,3.0,88,65.0,No, online ,Fail
